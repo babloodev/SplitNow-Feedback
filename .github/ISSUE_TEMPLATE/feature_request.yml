@@ -1,0 +1,52 @@
+name: Feature Request / New Functionality
+description: Propose a new feature, workflow, or functionality you would like in SplitNow.
+title: "[Feature]: "
+labels: ["feature-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping shape SplitNow! Describe the feature or functionality you would like added.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area of SplitNow
+      description: Which part of the app does this feature belong to?
+      options:
+        - Groups & Invites
+        - Adding / Splitting Expenses
+        - Settlements & Debt Simplification
+        - Reports & Analytics
+        - Activity & Notifications
+        - Offline / PWA Experience
+        - Profile & Currencies
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem or need does this solve?
+      description: Tell us about the real-world scenario (e.g., group trips, roommates, recurring bills).
+      placeholder: Currently when I split...
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Functionality
+      description: Describe how you envision this working in SplitNow.
+      placeholder: It would be great if SplitNow allowed...
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform Preference
+      options:
+        - All Platforms (Web, PWA, Mobile)
+        - Desktop Web
+        - Mobile Web / PWA
+        - Mobile App
+    validations:
+      required: false

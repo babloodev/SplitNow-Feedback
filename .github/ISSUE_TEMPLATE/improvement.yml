@@ -1,0 +1,19 @@
+name: UX / Performance Suggestion
+description: Suggest a design polish, speed improvement, or usability enhancement.
+title: "[Improvement]: "
+labels: ["enhancement", "ui-ux"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What can we make smoother or faster?
+      placeholder: Share any UI, navigation, or workflow improvement idea...
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Additional Context (Optional)
+      placeholder: Any examples, screenshots, or details...
+    validations:
+      required: false

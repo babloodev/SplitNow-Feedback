@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Visit SplitNow Web App
+    url: https://splitnow.in
+    about: Open SplitNow to split bills, manage groups, and settle up.
+  - name: Contact Support via Email
+    url: mailto:info@splitnow.in
+    about: Reach out directly for account or private support inquiries.
